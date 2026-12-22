@@ -25,12 +25,12 @@ I'm a member of the WordPress.org Plugins Team since April 2026, sponsored by Si
 ## 🔧 Recent open source work
 
 <!-- PRS:START -->
+- [Docs: document directory paths and ZIP URLs for `wp plugin check <plugin>`](https://github.com/WordPress/plugin-check/pull/1530) · `WordPress/plugin-check` · merged
+- [Add a CONTRIBUTING.md](https://github.com/WordPress/smtp/pull/133) · `WordPress/smtp` · merged
+- [Update Tested up to to WordPress 7.2](https://github.com/WordPress/plugin-check/pull/1585) · `WordPress/plugin-check` · merged
 - [Reject ports above 65535 on the settings screen](https://github.com/WordPress/smtp/pull/38) · `WordPress/smtp` · merged
 - [Redact every password field from the connection log](https://github.com/WordPress/smtp/pull/37) · `WordPress/smtp` · merged
 - [Show the error hint in wp smtp test](https://github.com/WordPress/smtp/pull/36) · `WordPress/smtp` · merged
-- [Create the log table before the first email after an update](https://github.com/WordPress/smtp/pull/35) · `WordPress/smtp` · merged
-- [Show helpful hints when a test email fails](https://github.com/WordPress/smtp/pull/22) · `WordPress/smtp` · merged
-- [Add WP-CLI commands to configure and test SMTP](https://github.com/WordPress/smtp/pull/20) · `WordPress/smtp` · merged
 <!-- PRS:END -->
 
 ## 📬 Get in touch
