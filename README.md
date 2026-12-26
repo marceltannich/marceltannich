@@ -25,11 +25,11 @@ I'm a member of the WordPress.org Plugins Team since April 2026, sponsored by Si
 ## 🔧 Recent open source work
 
 <!-- PRS:START -->
-- [feat: Record the source of a translation and mark it outdated](https://github.com/davidperezgar/lang/pull/69) · `davidperezgar/lang` · open
-- [feat: Fire cache events when languages or translations change](https://github.com/davidperezgar/lang/pull/70) · `davidperezgar/lang` · open
-- [test: Add Playground previews for every pull request](https://github.com/davidperezgar/lang/pull/66) · `davidperezgar/lang` · open
-- [docs: Add a readme.txt for the WordPress.org directory](https://github.com/davidperezgar/lang/pull/65) · `davidperezgar/lang` · open
-- [feat: Keep post languages on uninstall and in exports](https://github.com/davidperezgar/lang/pull/64) · `davidperezgar/lang` · open
+- [feat: Record the source of a translation and mark it outdated](https://github.com/davidperezgar/multilingual/pull/69) · `davidperezgar/multilingual` · open
+- [feat: Fire cache events when languages or translations change](https://github.com/davidperezgar/multilingual/pull/70) · `davidperezgar/multilingual` · open
+- [test: Add Playground previews for every pull request](https://github.com/davidperezgar/multilingual/pull/66) · `davidperezgar/multilingual` · open
+- [docs: Add a readme.txt for the WordPress.org directory](https://github.com/davidperezgar/multilingual/pull/65) · `davidperezgar/multilingual` · open
+- [feat: Keep post languages on uninstall and in exports](https://github.com/davidperezgar/multilingual/pull/64) · `davidperezgar/multilingual` · open
 - [Docs: document directory paths and ZIP URLs for `wp plugin check <plugin>`](https://github.com/WordPress/plugin-check/pull/1530) · `WordPress/plugin-check` · merged
 <!-- PRS:END -->
 
