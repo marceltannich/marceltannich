@@ -25,12 +25,12 @@ I'm a member of the WordPress.org Plugins Team since April 2026, sponsored by Si
 ## 🔧 Recent open source work
 
 <!-- PRS:START -->
+- [fix(settings): never save a different email address than the one entered](https://github.com/WordPress/smtp/pull/196) · `WordPress/smtp` · open
+- [feat(admin): check the SPF, DKIM and DMARC records of the From domain](https://github.com/WordPress/smtp/pull/194) · `WordPress/smtp` · open
 - [Keep existing user data in `wp user import-csv`](https://github.com/wp-cli/entity-command/pull/724) · `wp-cli/entity-command` · open
 - [Link the plugin directory guidelines skill from hooks-and-plugins.md](https://github.com/WordPress/agent-guide/pull/18) · `WordPress/agent-guide` · open
 - [Name the community SMTP plugin alongside the other community projects](https://github.com/WordPress/agent-guide/pull/16) · `WordPress/agent-guide` · open
 - [feat: Record the source of a translation and mark it outdated](https://github.com/davidperezgar/multilingual/pull/69) · `davidperezgar/multilingual` · open
-- [feat: Fire cache events when languages or translations change](https://github.com/davidperezgar/multilingual/pull/70) · `davidperezgar/multilingual` · open
-- [test: Add Playground previews for every pull request](https://github.com/davidperezgar/multilingual/pull/66) · `davidperezgar/multilingual` · open
 <!-- PRS:END -->
 
 ## 📬 Get in touch
