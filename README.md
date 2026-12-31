@@ -25,7 +25,7 @@ I'm a member of the WordPress.org Plugins Team since April 2026, sponsored by Si
 ## 🔧 Recent open source work
 
 <!-- PRS:START -->
-- [fix(settings): never save a different email address than the one entered](https://github.com/WordPress/smtp/pull/196) · `WordPress/smtp` · open
+- [fix(settings): never save a different email address than the one entered](https://github.com/WordPress/smtp/pull/196) · `WordPress/smtp` · merged
 - [feat(admin): check the SPF, DKIM and DMARC records of the From domain](https://github.com/WordPress/smtp/pull/194) · `WordPress/smtp` · open
 - [Keep existing user data in `wp user import-csv`](https://github.com/wp-cli/entity-command/pull/724) · `wp-cli/entity-command` · open
 - [Link the plugin directory guidelines skill from hooks-and-plugins.md](https://github.com/WordPress/agent-guide/pull/18) · `WordPress/agent-guide` · open
