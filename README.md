@@ -7,11 +7,11 @@ I'm a member of the WordPress.org Plugins Team since April 2026, sponsored by Si
 ## ✍️ Latest posts
 
 <!-- POSTS:START -->
+- [The new reality of WordPress support](https://www.tannich.com/new-reality-of-wordpress-support/) · 31 Dec 2026
 - [Speaking about the changing reality of WordPress support in Finland and the Netherlands](https://www.tannich.com/two-talks-ai-wordpress-support/) · 11 Oct 2026
 - [More Time for WordPress: Sponsored by SiteGround through Five for the Future](https://www.tannich.com/more-time-for-wordpress-sponsored-by-siteground-through-five-for-the-future/) · 07 Sep 2026
 - [WordPress Automation in 2026: Practical Workflows with WP-CLI & AI (WP Meetup Vienna)](https://www.tannich.com/wordpress-automation-in-2026-practical-workflows-with-wp-cli-ai-wp-meetup-vienna/) · 04 May 2026
 - [Speaking at WP Meetup Vienna](https://www.tannich.com/speaking-at-wp-meetup-vienna/) · 13 Jan 2026
-- [WordPress CLI Automation: Set Up a Site with WP-CLI and AI](https://www.tannich.com/wordpress-cli-automation-wp-cli-ai/) · 23 Sep 2025
 <!-- POSTS:END -->
 
 ## 🎤 Talks
@@ -25,11 +25,11 @@ I'm a member of the WordPress.org Plugins Team since April 2026, sponsored by Si
 ## 🔧 Recent open source work
 
 <!-- PRS:START -->
+- [Name the community SMTP plugin alongside the other community projects](https://github.com/WordPress/agent-guide/pull/16) · `WordPress/agent-guide` · open
+- [Link the plugin directory guidelines skill from hooks-and-plugins.md](https://github.com/WordPress/agent-guide/pull/18) · `WordPress/agent-guide` · merged
 - [fix(settings): never save a different email address than the one entered](https://github.com/WordPress/smtp/pull/196) · `WordPress/smtp` · merged
 - [feat(admin): check the SPF, DKIM and DMARC records of the From domain](https://github.com/WordPress/smtp/pull/194) · `WordPress/smtp` · open
 - [Keep existing user data in `wp user import-csv`](https://github.com/wp-cli/entity-command/pull/724) · `wp-cli/entity-command` · open
-- [Link the plugin directory guidelines skill from hooks-and-plugins.md](https://github.com/WordPress/agent-guide/pull/18) · `WordPress/agent-guide` · open
-- [Name the community SMTP plugin alongside the other community projects](https://github.com/WordPress/agent-guide/pull/16) · `WordPress/agent-guide` · open
 - [feat: Record the source of a translation and mark it outdated](https://github.com/davidperezgar/multilingual/pull/69) · `davidperezgar/multilingual` · open
 <!-- PRS:END -->
 
